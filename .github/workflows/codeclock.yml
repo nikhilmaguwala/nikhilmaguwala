@@ -9,6 +9,9 @@ on:
     - cron: "17 0 * * *"
     - cron: "17 1 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/codeclock.yml]  # rerun once when this workflow changes
 
 permissions:
   contents: write
@@ -41,8 +44,10 @@ jobs:
       - name: Bump cache buster so GitHub refetches the images
         if: steps.gate.outputs.run == 'true'
         run: |
-          today=$(TZ=Europe/Berlin date +%Y%m%d)
-          sed -i -E "s/(\/card\/[a-z]+\.svg[^\"#]*&v=)[0-9]{8}/\1${today}/g" README.md
+          # Date plus time, so a manual run on the same day still changes the URLs and GitHub refetches.
+          # Scheduled runs still match "&v=<today>" in the gate above, because the date is the prefix.
+          stamp=$(TZ=Europe/Berlin date +%Y%m%d%H%M)
+          sed -i -E "s/(\/card\/[a-z]+\.svg[^\"#]*&v=)[0-9]{8,12}/\1${stamp}/g" README.md
 
       - name: Commit
         if: steps.gate.outputs.run == 'true'
