@@ -2,7 +2,7 @@
 
 [![hits](https://hits.sh/github.com/silentsoft/hits.svg?color=2311cc)](https://hits.sh/github.com/silentsoft/hits/)
 
-[![wakatime](https://wakatime.com/badge/user/369b6a3a-7953-4ff9-b7c7-be53d0a7ccc6.svg)](https://wakatime.com/@369b6a3a-7953-4ff9-b7c7-be53d0a7ccc6)
+<a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612031114" /></a>
 
 ## Backend & Platform Engineer | SDE II | Deputy Tech Lead
 
