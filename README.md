@@ -4,7 +4,7 @@
 
 <a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612091240" /></a>
 
-## Backend & Platform Engineer | SDE II | Deputy Tech Lead
+## Software Development Engineer
 
 - 🌱 Software Engineer at [osapiens](https://osapiens.com/). I build backend services, APIs, and integrations for enterprise applications and work across the TypeScript backend and React frontend, from design through testing and release.
 - 🌱 Previously SDE II & Deputy Tech Lead at [abaut GmbH](https://www.abaut.de/), Munich, Germany (Home Office). I led delivery across SiteView Analytics, Abaut Hub, Abby AI, AEMP telematics, and Generic Labeling, supporting more than 1,000 construction machines. I reduced analytics loading times by 35%, improved labeling speed by approximately 40%, built a multilingual site analyst with SQL tool-calling, and led the migration of Generic Labeling to React 19.
