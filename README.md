@@ -1,51 +1,20 @@
-# Hi, I’m Nikhil Maguwala 👋
+### Hi there, I'm Nikhil 👋
 
-I’m a backend-focused software engineer at osapiens with 5+ years of experience building APIs, data platforms and real-time services. My work has ranged from helping site managers query construction fleet data in plain language to building the systems behind a mobile healthcare app.
-
-## Experience
-
-### osapiens
-
-I design and build backend services, APIs and integrations for enterprise applications. I work across the TypeScript backend and React frontend, collaborating with product, engineering and QA on design, implementation, automated testing and release validation.
-
-### abaut GmbH · SDE II & Deputy Tech Lead
-
-I led delivery across SiteView Analytics, Abaut Hub, Abby AI, AEMP telematics and Generic Labeling. Together, these products supported operations for more than 1,000 construction machines across international customer sites.
-
-- Reduced analytics loading times by 35% and improved labeling speed by approximately 40%.
-- Built a multilingual AI site analyst that used SQL tool-calling to answer questions about site operations.
-- Led the Generic Labeling platform’s migration to React 19, reviewed code and mentored developers.
-
-### EVER Health · Senior Software Engineer (project-based)
-
-I owned notifications, analytics, observability and application infrastructure end to end for a cross-platform healthcare app. My work also included payment integrations and release infrastructure.
-
-I led the team’s delivery of agentic AI workflows, security audit workflows, precision workflows and EVER AI scoring. I combined hands-on development with guiding technical decisions and coordinating implementation across the team.
-
-## Selected projects
-
-- [ResolveAI](https://github.com/nikhilmaguwala/enterprise-ai-agent) — A Python and LangGraph support agent that combines company policies with live order data to answer customer questions.
-- [Webhook Delivery](https://github.com/nikhilmaguwala/webhook-delivery-prod) — A TypeScript service that signs webhook events, retries failed deliveries and shows delivery status in a developer dashboard.
-- [Norway Tenders Pipeline](https://github.com/nikhilmaguwala/norway-tenders-pipeline) — A Python data pipeline for Norwegian pharmaceutical tenders.
-
-## Technologies
-
-| Area | Tools |
-| --- | --- |
-| Backend and data | TypeScript, Node.js, Python, SQL, PostgreSQL, Elasticsearch, Redis |
-| Frontend | React, Angular |
-| Cloud and delivery | AWS, Docker, Cloudflare Workers, GitHub Actions |
-
-## Teaching and education
-
-Previously, I was a Main Coding Instructor and Lead Mentor at [4Geeks Academy España](https://4geeks.com/) and a Software Developer at [La Net Team Software Solution](https://lanetteam.com/).
-
-I hold an M.Sc. in Data Science from FAU Erlangen-Nürnberg and a B.E. in Computer Engineering from Gujarat Technological University.
+[![hits](https://hits.sh/github.com/silentsoft/hits.svg?color=2311cc)](https://hits.sh/github.com/silentsoft/hits/)
 
 <a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612081159" /></a>
 
+## Backend & Platform Engineer | SDE II | Deputy Tech Lead
+
+- 🌱 Software engineer at [osapiens](https://osapiens.com/). I build backend services, APIs, and integrations for enterprise applications and work across the TypeScript backend and React frontend, from design through testing and release.
+- 🌱 Previously SDE II & Deputy Tech Lead at [abaut GmbH](https://www.abaut.de/), Munich, Germany (Home Office). I led delivery across SiteView Analytics, Abaut Hub, Abby AI, AEMP telematics, and Generic Labeling, supporting more than 1,000 construction machines. I reduced analytics loading times by 35%, improved labeling speed by approximately 40%, built a multilingual site analyst with SQL tool-calling, and led the migration of Generic Labeling to React 19.
+- 🌱 Previously Senior Software Engineer (Project-Based) at [EVER Health](https://everhealth.group/). I owned notifications, analytics, observability, and application infrastructure end to end for a cross-platform healthcare app. I also delivered payment integrations and release infrastructure and led the team’s work on agentic AI workflow setup, security audit workflows, precision workflows, and EVER AI scoring workflows.
+- 🌱 Was Main Coding Instructor & Lead Mentor at [4Geeks Academy España](https://4geeks.com/) (Apr 2023 – May 2024).
+- 🌱 Was Software Developer at [La Net Team Software Solution Pvt. Ltd.](https://lanetteam.com/) (Aug 2020 – Feb 2022).
+- 🎓 M.Sc. Data Science, [FAU Erlangen-Nürnberg](https://www.fau.de/) (2022–2024) | B.E. Computer Engineering, [Gujarat Technological University](https://www.gtu.ac.in/) (2017–2021).
+
 <!--CODECLOCK:START-->
-<h2>Coding stats</h2>
+<h2>Here is My Stats..</h2>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/dayparts.svg?days=0&tz=Europe%2FBerlin&theme=dark&v=202612081159"><img src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/dayparts.svg?days=0&tz=Europe%2FBerlin&theme=light&v=202612081159" alt="When I code" /></picture></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/weekdays.svg?days=0&tz=Europe%2FBerlin&theme=dark&v=202612081159"><img src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/weekdays.svg?days=0&tz=Europe%2FBerlin&theme=light&v=202612081159" alt="Most productive day" /></picture></p>
