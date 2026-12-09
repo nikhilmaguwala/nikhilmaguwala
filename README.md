@@ -2,6 +2,8 @@
 
 [![hits](https://hits.sh/github.com/silentsoft/hits.svg?color=2311cc)](https://hits.sh/github.com/silentsoft/hits/)
 
+<a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612081159" /></a>
+
 ## Backend & Platform Engineer | SDE II | Deputy Tech Lead
 
 - 🌱 Software Engineer at [osapiens](https://osapiens.com/). I build backend services, APIs, and integrations for enterprise applications and work across the TypeScript backend and React frontend, from design through testing and release.
