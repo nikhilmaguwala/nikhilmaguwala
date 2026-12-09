@@ -6,7 +6,7 @@
 
 ## Backend & Platform Engineer | SDE II | Deputy Tech Lead
 
-- 🌱 Software engineer at [osapiens](https://osapiens.com/). I build backend services, APIs, and integrations for enterprise applications and work across the TypeScript backend and React frontend, from design through testing and release.
+- 🌱 Software Engineer at [osapiens](https://osapiens.com/). I build backend services, APIs, and integrations for enterprise applications and work across the TypeScript backend and React frontend, from design through testing and release.
 - 🌱 Previously SDE II & Deputy Tech Lead at [abaut GmbH](https://www.abaut.de/), Munich, Germany (Home Office). I led delivery across SiteView Analytics, Abaut Hub, Abby AI, AEMP telematics, and Generic Labeling, supporting more than 1,000 construction machines. I reduced analytics loading times by 35%, improved labeling speed by approximately 40%, built a multilingual site analyst with SQL tool-calling, and led the migration of Generic Labeling to React 19.
 - 🌱 Previously Senior Software Engineer (Project-Based) at [EVER Health](https://everhealth.group/). I owned notifications, analytics, observability, and application infrastructure end to end for a cross-platform healthcare app. I also delivered payment integrations and release infrastructure and led the team’s work on agentic AI workflow setup, security audit workflows, precision workflows, and EVER AI scoring workflows.
 - 🌱 Was Main Coding Instructor & Lead Mentor at [4Geeks Academy España](https://4geeks.com/) (Apr 2023 – May 2024).
