@@ -2,7 +2,7 @@
 
 [![hits](https://hits.sh/github.com/silentsoft/hits.svg?color=2311cc)](https://hits.sh/github.com/silentsoft/hits/)
 
-<a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612081159" /></a>
+<a href="https://codeclock.runs-on.dev/"><img alt="CodeClock total coding time" src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/badge.svg?days=0&tz=Europe%2FBerlin&v=202612091240" /></a>
 
 ## Backend & Platform Engineer | SDE II | Deputy Tech Lead
 
@@ -16,7 +16,7 @@
 <!--CODECLOCK:START-->
 <h2>Coding Activity</h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/heatmap.svg?days=0&tz=Europe%2FBerlin&theme=dark&v=202612081159"><img src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/heatmap.svg?days=0&tz=Europe%2FBerlin&theme=light&v=202612081159" alt="Coding activity" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/heatmap.svg?days=0&tz=Europe%2FBerlin&theme=dark&v=202612091240"><img src="https://devtime-api-rxc1.onrender.com/public/Cpj_4qjYjRcWj2hkQmueSBCECZk-5zKA/card/heatmap.svg?days=0&tz=Europe%2FBerlin&theme=light&v=202612091240" alt="Coding activity" /></picture></p>
 <!--CODECLOCK:END-->
 
 
